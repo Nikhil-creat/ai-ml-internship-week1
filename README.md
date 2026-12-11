@@ -1,7 +1,7 @@
 # Week 1 – Python for Data Science
 
-**Internship:** AI/ML Internship – Next Gen Software Hub
-**Intern:** Nikhil Chary Sriramoju
+**Internship:** AI/ML Internship – Next Gen Software Hub  
+**Intern:** Nikhil Chary Sriramoju  
 **Task:** Task 1 – Python for Data Science (Week 1)
 
 ## Overview
@@ -44,6 +44,24 @@ This task covers Python fundamentals and the core data-science libraries (NumPy,
 - Students with a Pass result have higher attendance than those who fail.
 - The cleaned data is balanced: 508 Pass / 492 Fail.
 
+## Visualizations
+| | |
+|---|---|
+| ![Histogram](visualizations/01_final_score_histogram.png) | ![Scatter](visualizations/02_study_hours_vs_score.png) |
+| ![Bar](visualizations/03_avg_score_by_parent_education.png) | ![Pie](visualizations/04_pass_fail_pie.png) |
+
+![Boxplot](visualizations/05_attendance_boxplot.png)
+
+## Challenges faced
+- Deciding how to treat impossible values (study_hours above 16) without losing the whole row.
+- Choosing between mean and median for filling missing values (median chosen because of outliers).
+- Fixing inconsistent text such as `male`, `Female ` that created extra categories.
+
+## What I learned
+- How to inspect a dataset quickly with `shape`, `info()`, `isnull()` and `describe()`.
+- Why cleaning must be done before analysis, and how each choice affects the result.
+- Which Matplotlib chart suits which kind of question.
+
 ## Requirement coverage
 All 8 practical steps and all 4 submission items from the internship task PDF are covered. The notebook starts with a requirement checklist mapping each requirement to its step.
 
@@ -55,8 +73,6 @@ student_performance_cleaned.csv      # cleaned dataset
 generate_dataset.py                  # script used to create the dataset
 visualizations/                      # saved charts (PNG)
 README.md
-VIVA_PREP.md                         # questions to prepare for review
-SUBMISSION_GUIDE.md                  # checklist, GitHub and form steps
 requirements.txt
 ```
 
